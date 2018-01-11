@@ -1,4 +1,4 @@
-# Flashing Host Images
+## Flashing Host Images
 
 Flashing CBA (Container-based Android) images on Pixel XL is quite simple, nothing different from the essential [AOSP ROM images installation](https://source.android.com/setup/running), conceptually, you can follow the following steps to flash CBA images
 
@@ -14,7 +14,7 @@ Flashing CBA (Container-based Android) images on Pixel XL is quite simple, nothi
   - Rebooting the device
     - fastboot reboot
 
-# Pushing container's block device images onto device
+## Pushing container's block device images onto device
 
 Before a container can be ready for launching, we need to prepare its required block devices images. 
 
@@ -32,7 +32,7 @@ $ adb push $CONTAINER_IMAGES_HOME/data-persist.img.raw  /data/maru/con1/data-per
 $ adb reboot
 ```
 
-# Booting Container-based Pixel XL
+## Booting Container-based Pixel XL
 
 It takes longer when booting form a cleanly flashed Pixel XL,  this is because some of the prebuild APPs are not pre-compiled into odex. basically, please following the steps to when booting
 
@@ -42,6 +42,6 @@ It takes longer when booting form a cleanly flashed Pixel XL,  this is because s
   - he container won't start if the host does NOT finish provisioning
   - please also finish setup wizard provisioning in container as well, we encourage you to use different Google account on container
 
-# Switching Between Host and Container
+## Switching Between Host and Container
 
 Please launch the prebuild "aSwitch" APP to switch host and container.

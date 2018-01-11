@@ -1,6 +1,6 @@
 ## Debugging Android Host
 
-Debugging Android host is identical essential Android debug, you can fully utilize all the experience and tools you have to debug Android frameworks and Linux kernel. If you're new to Android, you can simply follow the instructions on "Configure On-Device Developer Options" page on Android Studio website.
+Debugging Android host is identical essential Android debug, you can fully utilize all the experience and tools you have to debug Android frameworks and Linux kernel. If you're new to Android, you can simply follow the instructions on "[Configure On-Device Developer Options](https://developer.android.com/studio/debug/dev-options.html)" page on Android Studio website.
 
 ## Debugging Android Container
 

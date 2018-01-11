@@ -4,7 +4,7 @@ Debugging Android host is identical essential Android debug, you can fully utili
 
 ## Debugging Android Container
 
-t is the Android host that dominates the USB device, so it not possible to connect container's adbd through usb, instead, you should connect to container through network. For more information, please reference the network configuration of Android host and container on project Wiki page.
+It is the Android host that dominates the USB device, so it not possible to connect container's adbd through usb, instead, you should connect to container through network. For more information, please reference the network configuration of Android host and container on project Wiki page.
 
 You can connect to container in 2 following similar ways
 
